@@ -240,21 +240,10 @@ public:
         a follow-up position of the previous one.
         It will also reuse the tree if it is the same position but the last
         search was aborted. The default value is true, because this is
-        the usually preferred behavior during games to save search time.
-        @see set_reuse_tree() */
+        the usually preferred behavior during games to save search time. */
     void set_reuse_subtree(bool enable);
 
     bool get_reuse_subtree() const;
-
-    /** Reuse the tree from the previous search if the current position is
-        the same position as the previous one.
-        The default value is false, because the usually preferred behavior
-        is to see if the search generates different moves when doing subsequent
-        searches in the same position.
-        @see set_reuse_subtree() */
-    void set_reuse_tree(bool enable);
-
-    bool get_reuse_tree() const;
 
     /** Maximum parent visit count for applying RAVE. */
     void set_rave_parent_max(Float n);
@@ -473,8 +462,6 @@ private:
     bool m_deterministic;
 
     bool m_reuse_subtree = true;
-
-    bool m_reuse_tree = false;
 
     /** Player to play at the root node of the search. */
     PlayerInt m_player;
@@ -876,12 +863,6 @@ inline bool SearchBase<S, M, R>::get_reuse_subtree() const
 }
 
 template<class S, class M, class R>
-inline bool SearchBase<S, M, R>::get_reuse_tree() const
-{
-    return m_reuse_tree;
-}
-
-template<class S, class M, class R>
 inline S& SearchBase<S, M, R>::get_state(unsigned thread_id)
 {
     LIBBOARDGAME_ASSERT(thread_id < m_threads.size());
@@ -1076,8 +1057,7 @@ bool SearchBase<S, M, R>::search(Move& mv, Float max_count,
     else
         for (PlayerInt i = 0; i < m_nu_players; ++i)
             m_root_val[i].init(SearchParamConst::tie_value, 1);
-    if ((m_reuse_subtree && (is_followup || (is_same && m_abort.test())))
-            || (m_reuse_tree && is_same))
+    if (m_reuse_subtree && (is_followup || (is_same && m_abort.test())))
     {
         size_t tree_nodes = m_tree.get_nu_nodes();
         if (m_followup_sequence.empty())
@@ -1353,12 +1333,6 @@ template<class S, class M, class R>
 void SearchBase<S, M, R>::set_reuse_subtree(bool enable)
 {
     m_reuse_subtree = enable;
-}
-
-template<class S, class M, class R>
-void SearchBase<S, M, R>::set_reuse_tree(bool enable)
-{
-    m_reuse_tree = enable;
 }
 
 template<class S, class M, class R>
