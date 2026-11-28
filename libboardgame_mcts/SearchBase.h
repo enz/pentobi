@@ -236,11 +236,14 @@ public:
 
     Float get_exploration_constant() const { return m_exploration_constant; }
 
-    /** Reuse the subtree from the previous search if the current position is
+    /** Reuse the subtree from the previous search when the current position is
         a follow-up position of the previous one.
-        It will also reuse the tree if it is the same position but the last
-        search was aborted. The default value is true, because this is
-        the usually preferred behavior during games to save search time. */
+        The default is true to save search time during games. If the position
+        is the same position and the previous search was aborted, it reuses the
+        full tree, allowing GUI actions that temporarily abort the search to
+        resume it efficiently. Otherwise, the tree is not reused, allowing
+        users to see if repeated searches in the same position generate
+        different moves. */
     void set_reuse_subtree(bool enable);
 
     bool get_reuse_subtree() const;
