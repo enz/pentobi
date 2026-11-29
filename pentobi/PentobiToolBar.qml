@@ -77,7 +77,7 @@ PentobiToolBarBase {
         PentobiToolButton {
             iconSource: "pentobi-play"
             action: actionPlay
-            visible:!  isMobile || action.enabled
+            visible: ! isMobile || action.enabled
             autoRepeat: true
             // Use fast autorepeat to avoid flickering of
             // PentobiToolButton.pressedAnimation, presses while computer is
