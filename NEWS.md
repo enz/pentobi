@@ -10,6 +10,8 @@ Version 31.1-dev (v31-fixes)
 ----------------------------
 
 * Fixed crash caused by search tree reuse when setup was used (issue #30)
+* Fixed debug assertion when generating moves in setup positions where a
+  first move could cover an opponent’s starting point
 * Fixed search tree reuse after aborted searches (issue #31)
 * Find Moves and GTP command all_legal in Callisto did not restrict the
   piece to the 1x1 piece in the second move (issue #32)
