@@ -35,7 +35,7 @@ foreach(lang ${linguas})
         --xml --template "${CMAKE_CURRENT_SOURCE_DIR}/docbook/index.xml"
         -l "${lang}" -o "help/index_${lang}.xml" --replace-text
         "${CMAKE_CURRENT_SOURCE_DIR}/po/${lang}.po"
-        DEPENDS docbook/index.xml
+        DEPENDS docbook/index.xml "${CMAKE_CURRENT_SOURCE_DIR}/po/${lang}.po"
         )
 endforeach()
 
