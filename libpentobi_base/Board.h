@@ -115,11 +115,8 @@ public:
         of a unique piece per player. */
     unsigned get_nu_left_piece(Color c, Piece piece) const;
 
-    /** Get number of points of a color including the bonus. */
+    /** Get number of points of a color. */
     ScoreType get_points(Color c) const { return m_state_color[c].points; }
-
-    /** Get number of bonus points of a color. */
-    ScoreType get_bonus(Color c) const;
 
     /** Is a point a potential attachment point for a color.
         Does not check if the point is forbidden. */
@@ -383,12 +380,6 @@ private:
 
     /** See get_needed_starting_points() */
     unsigned m_needed_starting_points;
-
-    /** Bonus for playing all pieces. */
-    ScoreType m_bonus_all_pieces;
-
-    /** Bonus for playing the 1-piece last. */
-    ScoreType m_bonus_one_piece;
 
     /** Caches get_piece_info(piece).get_score_points() */
     PieceMap<ScoreType> m_score_points;
@@ -746,22 +737,7 @@ inline void Board::place(Color c, Move mv)
     LIBBOARDGAME_ASSERT(state_color.nu_left_piece[piece] > 0);
     auto score_points = m_score_points[piece];
     if (--state_color.nu_left_piece[piece] == 0)
-    {
         state_color.pieces_left.remove_fast(piece);
-        if (MAX_SIZE == 22) // GembloQ
-        {
-            LIBBOARDGAME_ASSERT(m_bonus_all_pieces == 0);
-            LIBBOARDGAME_ASSERT(m_bonus_one_piece == 0);
-        }
-        else if (state_color.pieces_left.empty())
-        {
-            state_color.points += m_bonus_all_pieces;
-            if (MAX_SIZE == 7) // Nexos
-                LIBBOARDGAME_ASSERT(m_bonus_one_piece == 0);
-            else if (score_points == 1)
-                state_color.points += m_bonus_one_piece;
-        }
-    }
     ++m_state_base.nu_onboard_pieces_all;
     ++state_color.nu_onboard_pieces;
     state_color.points += score_points;

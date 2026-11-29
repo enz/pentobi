@@ -15,10 +15,6 @@ Item {
     property real points1: gameModel.points1
     property real points2: gameModel.points2
     property real points3: gameModel.points3
-    property real bonus0: gameModel.bonus0
-    property real bonus1: gameModel.bonus1
-    property real bonus2: gameModel.bonus2
-    property real bonus3: gameModel.bonus3
     property bool hasMoves0: gameModel.hasMoves0
     property bool hasMoves1: gameModel.hasMoves1
     property bool hasMoves2: gameModel.hasMoves2
@@ -63,7 +59,6 @@ Item {
             id: colorScore0
 
             value: root.points0
-            bonus: root.bonus0
             isFinal: ! root.hasMoves0
             fontSize: rowLayout.height
             color: color0[0]
@@ -75,7 +70,6 @@ Item {
             id: colorScore1
 
             value: root.points1
-            bonus: root.bonus1
             isFinal: ! root.hasMoves1
             fontSize: rowLayout.height
             color: color1[0]
@@ -88,7 +82,6 @@ Item {
 
             visible: gameModel.nuColors > 2
             value: root.points2
-            bonus: root.bonus2
             isFinal: ! root.hasMoves2
             fontSize: rowLayout.height
             color: color2[0]
@@ -102,7 +95,6 @@ Item {
             visible: gameModel.nuColors > 3
                      && gameModel.gameVariant !== "classic_3"
             value: root.points3
-            bonus: root.bonus3
             isFinal: ! root.hasMoves3
             fontSize: rowLayout.height
             color: color3[0]

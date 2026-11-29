@@ -4,7 +4,8 @@ Pentobi Release Notes
 Version 32.0-dev (main)
 -----------------------
 
-* …
+* Removed the bonus rule, as it is now optional under Mattel's official
+  rules and adds little to gameplay
 
 Version 31.2-dev (v31-fixes)
 ----------------------------

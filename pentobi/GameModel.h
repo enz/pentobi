@@ -73,10 +73,6 @@ class GameModel
     Q_PROPERTY(float points1 READ points1 NOTIFY points1Changed)
     Q_PROPERTY(float points2 READ points2 NOTIFY points2Changed)
     Q_PROPERTY(float points3 READ points3 NOTIFY points3Changed)
-    Q_PROPERTY(float bonus0 READ bonus0 NOTIFY bonus0Changed)
-    Q_PROPERTY(float bonus1 READ bonus1 NOTIFY bonus1Changed)
-    Q_PROPERTY(float bonus2 READ bonus2 NOTIFY bonus2Changed)
-    Q_PROPERTY(float bonus3 READ bonus3 NOTIFY bonus3Changed)
     Q_PROPERTY(bool hasMoves0 READ hasMoves0 NOTIFY hasMoves0Changed)
     Q_PROPERTY(bool hasMoves1 READ hasMoves1 NOTIFY hasMoves1Changed)
     Q_PROPERTY(bool hasMoves2 READ hasMoves2 NOTIFY hasMoves2Changed)
@@ -265,14 +261,6 @@ public:
 
     float points3() const { return m_points3; }
 
-    float bonus0() const { return m_bonus0; }
-
-    float bonus1() const { return m_bonus1; }
-
-    float bonus2() const { return m_bonus2; }
-
-    float bonus3() const { return m_bonus3; }
-
     bool hasMoves0() const { return m_hasMoves0; }
 
     bool hasMoves1() const { return m_hasMoves1; }
@@ -370,14 +358,6 @@ signals:
     void points2Changed();
 
     void points3Changed();
-
-    void bonus0Changed();
-
-    void bonus1Changed();
-
-    void bonus2Changed();
-
-    void bonus3Changed();
 
     void hasEarlierVarChanged();
 
@@ -514,14 +494,6 @@ private:
     float m_points2 = 0;
 
     float m_points3 = 0;
-
-    float m_bonus0 = 0;
-
-    float m_bonus1 = 0;
-
-    float m_bonus2 = 0;
-
-    float m_bonus3 = 0;
 
     bool m_hasMoves0 = true;
 

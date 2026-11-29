@@ -154,26 +154,6 @@ void Board::gen_moves(Color c, Point p, Piece piece, unsigned adj_status,
         }
 }
 
-ScoreType Board::get_bonus(Color c) const
-{
-    if (! get_pieces_left(c).empty())
-        return 0;
-    auto bonus = m_bonus_all_pieces;
-    unsigned i = m_moves.size();
-    while (i > 0)
-    {
-        --i;
-        if (m_moves[i].color == c)
-        {
-            auto piece = get_move_piece(m_moves[i].move);
-            if (m_score_points[piece] == 1)
-                bonus += m_bonus_one_piece;
-            break;
-        }
-    }
-    return bonus;
-}
-
 Color Board::get_effective_to_play() const
 {
     return get_effective_to_play(get_to_play());
@@ -322,9 +302,6 @@ void Board::init(Variant variant, const Setup* setup)
         place_setup(m_setup);
         m_state_base.to_play = setup->to_play;
         optimize_attach_point_lists();
-        for (Color c : get_colors())
-            if (m_state_color[c].pieces_left.empty())
-                m_state_color[c].points += m_bonus_all_pieces;
     }
     m_moves.clear();
 }
@@ -380,22 +357,6 @@ void Board::init_variant(Variant variant)
     m_piece_set = m_bc->get_piece_set();
     m_geometry_type = libpentobi_base::get_geometry_type(variant);
     m_is_callisto = (m_geometry_type == GeometryType::callisto);
-    if ((m_piece_set == PieceSet::classic && variant != Variant::junior)
-            || m_piece_set == PieceSet::trigon)
-    {
-        m_bonus_all_pieces = 15;
-        m_bonus_one_piece = 5;
-    }
-    else if (m_piece_set == PieceSet::nexos)
-    {
-        m_bonus_all_pieces = 10;
-        m_bonus_one_piece = 0;
-    }
-    else
-    {
-        m_bonus_all_pieces = 0;
-        m_bonus_one_piece = 0;
-    }
     m_max_piece_size = m_bc->get_max_piece_size();
     m_max_adj_attach = m_bc->get_max_adj_attach();
     m_geo = &m_bc->get_geometry();

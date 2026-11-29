@@ -1665,21 +1665,17 @@ void GameModel::updateProperties(bool restoreDefaultState)
     bool isNexos = (bd.get_board_type() == BoardType::nexos);
     set(m_points0, bd.get_points(Color(0)), &GameModel::points0Changed);
     set(m_points1, bd.get_points(Color(1)), &GameModel::points1Changed);
-    set(m_bonus0, bd.get_bonus(Color(0)), &GameModel::bonus0Changed);
-    set(m_bonus1, bd.get_bonus(Color(1)), &GameModel::bonus1Changed);
     set(m_hasMoves0, bd.has_moves(Color(0)), &GameModel::hasMoves0Changed);
     set(m_hasMoves1, bd.has_moves(Color(1)), &GameModel::hasMoves1Changed);
     bool isFirstPieceAny = false;
     if (m_nuColors > 2)
     {
         set(m_points2, bd.get_points(Color(2)), &GameModel::points2Changed);
-        set(m_bonus2, bd.get_bonus(Color(2)), &GameModel::bonus2Changed);
         set(m_hasMoves2, bd.has_moves(Color(2)), &GameModel::hasMoves2Changed);
     }
     if (m_nuColors > 3)
     {
         set(m_points3, bd.get_points(Color(3)), &GameModel::points3Changed);
-        set(m_bonus3, bd.get_bonus(Color(3)), &GameModel::bonus3Changed);
         set(m_hasMoves3, bd.has_moves(Color(3)), &GameModel::hasMoves3Changed);
     }
     m_tmpPoints.clear();

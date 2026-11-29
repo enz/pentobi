@@ -13,7 +13,6 @@ Item {
     property alias color: point.color
     property bool isFinal
     property real value
-    property real bonus
     property alias fontSize: text.font.pixelSize
 
     implicitWidth: point.implicitWidth + text.implicitWidth
@@ -36,9 +35,7 @@ Item {
             left: point.right
             leftMargin: 0.14 * font.pixelSize
         }
-        text: ! root.isFinal ?
-                  "%L1".arg(root.value) :
-                  "<u>%L1</u>%2".arg(root.value).arg(root.bonus > 0 ? "*" : "")
+        text: (root.isFinal ? "<u>%L1</u>" : "%L1").arg(root.value)
         opacity: 0.8
     }
 }
