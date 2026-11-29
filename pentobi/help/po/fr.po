@@ -86,18 +86,13 @@ msgid ""
 "When the player of a color cannot place any more pieces, the player passes "
 "and the next color continues. When none of the players can place any more "
 "pieces, the player with the highest score wins. The score of a color is the "
-"number of squares on the board occupied by the color, plus a bonus of 15 "
-"points if the color could place all of its pieces, plus an additional bonus "
-"of 5 points if the color could place all pieces and the last piece played "
-"was the one-square piece."
+"number of squares on the board occupied by the color."
 msgstr ""
 "Lorsque le joueur d'une couleur ne peut plus placer de pièces, il passe son "
 "tour et la couleur suivante continue. Lorsqu'aucun joueur ne peut plus "
 "placer de pièces, le joueur avec le score le plus élevé gagne. Le score "
 "d'une couleur est le nombre de cases occupées sur le plateau par cette "
-"couleur, plus un bonus de 15 points si la couleur a pu placer toutes ses "
-"pièces, et un bonus supplémentaire de 5 points si la couleur a pu placer "
-"toutes ses pièces et que la dernière pièce jouée était la pièce de un carré."
+"couleur."
 
 #: docbook/index.xml
 msgid "Rules for Two Players"
@@ -241,10 +236,6 @@ msgstr ""
 "reçoivent deux de chaque polyomino."
 
 #: docbook/index.xml
-msgid "Bonus points are not used in Junior."
-msgstr "Les points bonus ne sont pas utilisés dans Junior."
-
-#: docbook/index.xml
 msgid "Nexos Rules"
 msgstr "Règles du Nexos"
 
@@ -289,12 +280,10 @@ msgstr ""
 #: docbook/index.xml
 msgid ""
 "The score of a color is the number of line segments on the board covered by "
-"the color, plus a bonus of 10 points if the color could place all of its "
-"pieces."
+"the color."
 msgstr ""
 "Le score d'une couleur est le nombre de segments de ligne sur le plateau "
-"couverts par cette couleur, plus un bonus de 10 points si la couleur a pu "
-"placer toutes ses pièces."
+"couverts par cette couleur."
 
 #: docbook/index.xml
 msgid ""
@@ -345,15 +334,14 @@ msgstr ""
 
 #: docbook/index.xml
 msgid ""
-"Scoring is done like in Blokus, half squares count 0.5 points. Bonus points "
-"are not used. Tie breaking by assigning additional values to the pieces, as "
-"described in the official GembloQ rules, is currently not supported by "
-"Pentobi."
+"Scoring is done like in Blokus, half squares count 0.5 points. Tie breaking "
+"by assigning additional values to the pieces, as described in the official "
+"GembloQ rules, is currently not supported by Pentobi."
 msgstr ""
 "Le score est calculé comme dans Blokus, les demi-cases comptent 0,5 point. "
-"Les points bonus ne sont pas utilisés. Le départage par l'attribution de "
-"valeurs supplémentaires aux pièces, comme décrit dans les règles officielles"
-" de GembloQ, n'est actuellement pas pris en charge par Pentobi."
+"Le départage par l'attribution de valeurs supplémentaires aux pièces, "
+"comme décrit dans les règles officielles de GembloQ, n'est actuellement pas "
+"pris en charge par Pentobi."
 
 #: docbook/index.xml
 msgid "Rules for Two and Three Players"
@@ -415,13 +403,12 @@ msgstr ""
 #: docbook/index.xml
 msgid ""
 "The score of a color is the number of squares on the board occupied by the "
-"color not counting 1×1 pieces. Bonus points are not used. Unlike in Blokus, "
-"ties are broken in favor of the player who started later."
+"color not counting 1×1 pieces. Unlike in Blokus, ties are broken in favor of "
+"the player who started later."
 msgstr ""
 "Le score d'une couleur est le nombre de cases sur le plateau occupées par "
-"cette couleur, sans compter les pièces de 1×1. Les points bonus ne sont pas "
-"utilisés. Contrairement à Blokus, en cas d'égalité, le départage est en "
-"faveur du joueur qui a commencé plus tard."
+"cette couleur, sans compter les pièces de 1×1. Contrairement à Blokus, en "
+"cas d'égalité, le départage est en faveur du joueur qui a commencé plus tard."
 
 #: docbook/index.xml
 msgid ""
@@ -474,16 +461,12 @@ msgstr ""
 
 #: docbook/index.xml
 msgid ""
-"The score display shows the current points for each color or player. The "
-"points are the sum of on-board points and bonus points. Points are "
-"underlined if they are final because the color cannot play more pieces. A "
-"small star indicates that the points include a bonus."
+"The score display shows the current points for each color or player. Points "
+"are underlined if they are final because the color cannot play more pieces."
 msgstr ""
 "L'affichage du score montre les points actuels pour chaque couleur ou "
-"joueur. Les points sont la somme des points sur le plateau et des points "
-"bonus. Les points sont soulignés s'ils sont définitifs, car la couleur ne "
-"peut plus jouer d'autres pièces. Une petite étoile indique que les points "
-"incluent un bonus."
+"joueur. Les points sont soulignés s'ils sont définitifs, car la couleur ne "
+"peut plus jouer d'autres pièces."
 
 #: docbook/index.xml
 msgid "Playing Against the Computer"

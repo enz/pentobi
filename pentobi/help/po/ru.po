@@ -87,18 +87,12 @@ msgid ""
 "When the player of a color cannot place any more pieces, the player passes "
 "and the next color continues. When none of the players can place any more "
 "pieces, the player with the highest score wins. The score of a color is the "
-"number of squares on the board occupied by the color, plus a bonus of 15 "
-"points if the color could place all of its pieces, plus an additional bonus "
-"of 5 points if the color could place all pieces and the last piece played "
-"was the one-square piece."
+"number of squares on the board occupied by the color."
 msgstr ""
 "Когда игрок одного цвета не может разместить больше фигур, игрок пасует, и "
 "ход переходит следующему цвету. Когда никто из игроков не может разместить "
 "больше фигур, побеждает игрок с наибольшим количеством очков. Оценка цвета -"
-" это количество квадратов на доске, занятых этим цветом, плюс бонус в "
-"размере 15 очков, если цвет смог разместить все свои фигуры, плюс "
-"дополнительный бонус в размере 5 очков, если цвет смог разместить все фигуры"
-" и последней сыгранной фигурой была фигура с одним квадратом."
+" это количество квадратов на доске, занятых этим цветом."
 
 #: docbook/index.xml
 msgid "Rules for Two Players"
@@ -236,10 +230,6 @@ msgstr ""
 " размера фигур из 5 элементов, и игроки получают два варианта из полимино."
 
 #: docbook/index.xml
-msgid "Bonus points are not used in Junior."
-msgstr "Бонусные баллы не используются в Юниор."
-
-#: docbook/index.xml
 msgid "Nexos Rules"
 msgstr "Правила для игры Нексос"
 
@@ -283,11 +273,9 @@ msgstr ""
 #: docbook/index.xml
 msgid ""
 "The score of a color is the number of line segments on the board covered by "
-"the color, plus a bonus of 10 points if the color could place all of its "
-"pieces."
+"the color."
 msgstr ""
-"Очки цвета - это количество отрезков линии на доске, покрытых этим цветом, "
-"плюс бонус в размере 10 очков, если Цвет разместит все свои фигуры."
+"Очки цвета - это количество отрезков линии на доске, покрытых этим цветом."
 
 #: docbook/index.xml
 msgid ""
@@ -336,15 +324,14 @@ msgstr ""
 
 #: docbook/index.xml
 msgid ""
-"Scoring is done like in Blokus, half squares count 0.5 points. Bonus points "
-"are not used. Tie breaking by assigning additional values to the pieces, as "
-"described in the official GembloQ rules, is currently not supported by "
-"Pentobi."
+"Scoring is done like in Blokus, half squares count 0.5 points. Tie breaking "
+"by assigning additional values to the pieces, as described in the official "
+"GembloQ rules, is currently not supported by Pentobi."
 msgstr ""
 "Подсчет очков происходит так же, как в Блокус, полуквадраты дают 0,5 балла. "
-"Бонусные баллы не используются. Нарушение связи путем присвоения фигурам "
-"дополнительных значений, как описано в официальных правилах ГемблоQ, в "
-"настоящее время не поддерживается Pentobi."
+"Нарушение связи путем присвоения фигурам дополнительных значений, как "
+"описано в официальных правилах ГемблоQ, в настоящее время не поддерживается "
+"Pentobi."
 
 #: docbook/index.xml
 msgid "Rules for Two and Three Players"
@@ -403,12 +390,12 @@ msgstr ""
 #: docbook/index.xml
 msgid ""
 "The score of a color is the number of squares on the board occupied by the "
-"color not counting 1×1 pieces. Bonus points are not used. Unlike in Blokus, "
-"ties are broken in favor of the player who started later."
+"color not counting 1×1 pieces. Unlike in Blokus, ties are broken in favor of "
+"the player who started later."
 msgstr ""
 "Оценка цвета - это количество квадратов на доске, занятых цветом, не считая "
-"фигур 1×1. Бонусные баллы не используются. В отличие от Блокуса, при ничьей,"
-" счет идет в пользу игрока, который начал позже."
+"фигур 1×1. В отличие от Блокуса, при ничьей, счет идет в пользу игрока, "
+"который начал позже."
 
 #: docbook/index.xml
 msgid ""
@@ -459,15 +446,12 @@ msgstr ""
 
 #: docbook/index.xml
 msgid ""
-"The score display shows the current points for each color or player. The "
-"points are the sum of on-board points and bonus points. Points are "
-"underlined if they are final because the color cannot play more pieces. A "
-"small star indicates that the points include a bonus."
+"The score display shows the current points for each color or player. Points "
+"are underlined if they are final because the color cannot play more pieces."
 msgstr ""
 "На дисплее баллов отображаются текущие очки для каждого цвета или игрока. "
-"Баллы представляют собой сумму настольных и бонусных очков. Очки "
-"подчеркнуты, если они окончательные, потому что цвет не может играть больше "
-"фигур. Маленькая звездочка указывает на то, что очки включают бонус."
+"Очки подчеркнуты, если они окончательные, потому что цвет не может играть "
+"больше фигур."
 
 #: docbook/index.xml
 msgid "Playing Against the Computer"

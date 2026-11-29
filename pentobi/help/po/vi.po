@@ -83,15 +83,11 @@ msgid ""
 "When the player of a color cannot place any more pieces, the player passes "
 "and the next color continues. When none of the players can place any more "
 "pieces, the player with the highest score wins. The score of a color is the "
-"number of squares on the board occupied by the color, plus a bonus of 15 "
-"points if the color could place all of its pieces, plus an additional bonus "
-"of 5 points if the color could place all pieces and the last piece played "
-"was the one-square piece."
+"number of squares on the board occupied by the color."
 msgstr ""
 "Khi một màu không còn nước đi hợp lệ thì bỏ lượt, màu tiếp theo chơi tiếp. "
 "Khi tất cả đều không còn nước đi, người có điểm cao nhất thắng. Điểm của một"
-" màu = số ô chiếm được + 15 điểm nếu đặt hết 21 mảnh + thêm 5 điểm nếu đặt "
-"hết và mảnh cuối cùng là mảnh 1 ô."
+" màu = số ô chiếm được."
 
 #: docbook/index.xml
 msgid "Rules for Two Players"
@@ -218,10 +214,6 @@ msgstr ""
 "mảnh."
 
 #: docbook/index.xml
-msgid "Bonus points are not used in Junior."
-msgstr "Junior không dùng điểm thưởng."
-
-#: docbook/index.xml
 msgid "Nexos Rules"
 msgstr "Luật Nexos"
 
@@ -262,10 +254,9 @@ msgstr ""
 #: docbook/index.xml
 msgid ""
 "The score of a color is the number of line segments on the board covered by "
-"the color, plus a bonus of 10 points if the color could place all of its "
-"pieces."
+"the color."
 msgstr ""
-"Điểm của một màu = số đoạn đường bị chiếm + 10 điểm nếu đặt hết 24 mảnh."
+"Điểm của một màu = số đoạn đường bị chiếm."
 
 #: docbook/index.xml
 msgid ""
@@ -311,14 +302,12 @@ msgstr ""
 
 #: docbook/index.xml
 msgid ""
-"Scoring is done like in Blokus, half squares count 0.5 points. Bonus points "
-"are not used. Tie breaking by assigning additional values to the pieces, as "
-"described in the official GembloQ rules, is currently not supported by "
-"Pentobi."
+"Scoring is done like in Blokus, half squares count 0.5 points. Tie breaking "
+"by assigning additional values to the pieces, as described in the official "
+"GembloQ rules, is currently not supported by Pentobi."
 msgstr ""
-"Tính điểm giống Blokus, nửa ô tính 0.5 điểm. Không dùng điểm thưởng. Pentobi"
-" hiện không hỗ trợ cách phá hòa theo giá trị mảnh của luật GembloQ chính "
-"thức."
+"Tính điểm giống Blokus, nửa ô tính 0.5 điểm. Pentobi hiện không hỗ trợ cách "
+"phá hòa theo giá trị mảnh của luật GembloQ chính thức."
 
 #: docbook/index.xml
 msgid "Rules for Two and Three Players"
@@ -373,11 +362,11 @@ msgstr ""
 #: docbook/index.xml
 msgid ""
 "The score of a color is the number of squares on the board occupied by the "
-"color not counting 1×1 pieces. Bonus points are not used. Unlike in Blokus, "
-"ties are broken in favor of the player who started later."
+"color not counting 1×1 pieces. Unlike in Blokus, ties are broken in favor of "
+"the player who started later."
 msgstr ""
-"Điểm của một màu = số ô chiếm được (không tính mảnh 1×1). Không dùng điểm "
-"thưởng. Phá hòa ưu tiên người đi sau."
+"Điểm của một màu = số ô chiếm được (không tính mảnh 1×1). Phá hòa ưu tiên "
+"người đi sau."
 
 #: docbook/index.xml
 msgid ""
@@ -423,14 +412,11 @@ msgstr ""
 
 #: docbook/index.xml
 msgid ""
-"The score display shows the current points for each color or player. The "
-"points are the sum of on-board points and bonus points. Points are "
-"underlined if they are final because the color cannot play more pieces. A "
-"small star indicates that the points include a bonus."
+"The score display shows the current points for each color or player. Points "
+"are underlined if they are final because the color cannot play more pieces."
 msgstr ""
-"Bảng điểm hiển thị điểm hiện tại của từng màu/người chơi (tổng điểm ô + điểm"
-" thưởng). Điểm được gạch chân khi đã cuối cùng (màu đó không còn nước đi). "
-"Dấu sao nhỏ biểu thị có điểm thưởng."
+"Bảng điểm hiển thị điểm hiện tại của từng màu/người chơi. Điểm được gạch "
+"chân khi đã cuối cùng (màu đó không còn nước đi)."
 
 #: docbook/index.xml
 msgid "Playing Against the Computer"
