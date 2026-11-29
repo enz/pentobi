@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-05 18:57+0200\n"
+"POT-Creation-Date: 2026-11-29 15:05+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -66,10 +66,7 @@ msgid ""
 "When the player of a color cannot place any more pieces, the player passes "
 "and the next color continues. When none of the players can place any more "
 "pieces, the player with the highest score wins. The score of a color is the "
-"number of squares on the board occupied by the color, plus a bonus of 15 "
-"points if the color could place all of its pieces, plus an additional bonus "
-"of 5 points if the color could place all pieces and the last piece played "
-"was the one-square piece."
+"number of squares on the board occupied by the color."
 msgstr ""
 
 #: docbook/index.xml
@@ -174,10 +171,6 @@ msgid ""
 msgstr ""
 
 #: docbook/index.xml
-msgid "Bonus points are not used in Junior."
-msgstr ""
-
-#: docbook/index.xml
 msgid "Nexos Rules"
 msgstr ""
 
@@ -209,8 +202,7 @@ msgstr ""
 #: docbook/index.xml
 msgid ""
 "The score of a color is the number of line segments on the board covered by "
-"the color, plus a bonus of 10 points if the color could place all of its "
-"pieces."
+"the color."
 msgstr ""
 
 #: docbook/index.xml
@@ -248,10 +240,9 @@ msgstr ""
 
 #: docbook/index.xml
 msgid ""
-"Scoring is done like in Blokus, half squares count 0.5 points. Bonus points "
-"are not used. Tie breaking by assigning additional values to the pieces, as "
-"described in the official GembloQ rules, is currently not supported by "
-"Pentobi."
+"Scoring is done like in Blokus, half squares count 0.5 points. Tie breaking "
+"by assigning additional values to the pieces, as described in the official "
+"GembloQ rules, is currently not supported by Pentobi."
 msgstr ""
 
 #: docbook/index.xml
@@ -296,8 +287,8 @@ msgstr ""
 #: docbook/index.xml
 msgid ""
 "The score of a color is the number of squares on the board occupied by the "
-"color not counting 1×1 pieces. Bonus points are not used. Unlike in Blokus, "
-"ties are broken in favor of the player who started later."
+"color not counting 1×1 pieces. Unlike in Blokus, ties are broken in favor of "
+"the player who started later."
 msgstr ""
 
 #: docbook/index.xml
@@ -335,10 +326,8 @@ msgstr ""
 
 #: docbook/index.xml
 msgid ""
-"The score display shows the current points for each color or player. The "
-"points are the sum of on-board points and bonus points. Points are "
-"underlined if they are final because the color cannot play more pieces. A "
-"small star indicates that the points include a bonus."
+"The score display shows the current points for each color or player. Points "
+"are underlined if they are final because the color cannot play more pieces."
 msgstr ""
 
 #: docbook/index.xml

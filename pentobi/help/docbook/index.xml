@@ -65,10 +65,7 @@ pieces of the opponent colors.
 When the player of a color cannot place any more pieces, the player passes and
 the next color continues. When none of the players can place any more pieces,
 the player with the highest score wins. The score of a color is the number of
-squares on the board occupied by the color, plus a bonus of 15 points if the
-color could place all of its pieces, plus an additional bonus of 5 points if
-the color could place all pieces and the last piece played was the one-square
-piece.
+squares on the board occupied by the color.
 </para>
 <sect1>
 <title>Rules for Two Players</title>
@@ -206,9 +203,6 @@ size five and the players get two of each of those polyominoes.
 </imageobject>
 </mediaobject>
 </informalfigure>
-<para>
-Bonus points are not used in Junior.
-</para>
 </chapter>
 
 <chapter id="nexos_rules">
@@ -260,7 +254,7 @@ straight junctions cannot.
 </informalfigure>
 <para>
 The score of a color is the number of line segments on the board covered by the
-color, plus a bonus of 10 points if the color could place all of its pieces.
+color.
 </para>
 <sect1>
 <title>Rules for Two Players</title>
@@ -318,9 +312,9 @@ color.
 </mediaobject>
 </informalfigure>
 <para>
-Scoring is done like in Blokus, half squares count 0.5 points. Bonus points are
-not used. Tie breaking by assigning additional values to the pieces, as
-described in the official GembloQ rules, is currently not supported by Pentobi.
+Scoring is done like in Blokus, half squares count 0.5 points. Tie breaking by
+assigning additional values to the pieces, as described in the official
+GembloQ rules, is currently not supported by Pentobi.
 </para>
 <sect1>
 <title>Rules for Two and Three Players</title>
@@ -381,8 +375,8 @@ existing piece of the same color edge-to-edge.
 </informalfigure>
 <para>
 The score of a color is the number of squares on the board occupied by the
-color not counting 1×1 pieces. Bonus points are not used. Unlike in Blokus,
-ties are broken in favor of the player who started later.
+color not counting 1×1 pieces. Unlike in Blokus, ties are broken in favor of
+the player who started later.
 </para>
 <sect1>
 <title>Rules for Two and Three Players</title>
@@ -413,10 +407,8 @@ number in which the piece was played. A letter after the move number indicates
 that there exists a variation to this move (see below).
 </para>
 <para>
-The score display shows the current points for each color or player. The points
-are the sum of on-board points and bonus points. Points are underlined if they
-are final because the color cannot play more pieces. A small star indicates
-that the points include a bonus.
+The score display shows the current points for each color or player. Points are
+underlined if they are final because the color cannot play more pieces.
 </para>
 </sect1>
 <sect1>
