@@ -101,7 +101,10 @@ void State::add_starting_moves(Color c, const Board::PiecesLeftList& pieces,
     // status for all of its points does not change.
     Point p = find_best_starting_point(c);
     if (p.is_null())
+    {
+        moves.clear();
         return;
+    }
     unsigned nu_moves = 0;
     auto& marker = m_marker[c];
     auto& is_forbidden = m_bd.is_forbidden(c);
