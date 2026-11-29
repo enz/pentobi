@@ -4,7 +4,7 @@ Pentobi Release Notes
 Version 31.2-dev (v31-fixes)
 ----------------------------
 
-* …
+* Fixed localization rebuilds of manual when translations change
 
 Version 31.1 (29 Nov 2026)
 --------------------------
