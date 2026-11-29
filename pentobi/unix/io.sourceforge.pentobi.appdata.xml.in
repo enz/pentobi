@@ -82,15 +82,4 @@ https://pentobi.sourceforge.io/pentobi-gembloq-20240119.png</image>
 <mediatype>application/x-blokus-sgf</mediatype>
 </provides>
 <content_rating type="oars-1.1"/>
-<releases>
-<release version="31.1" date="2026-11-29">
-<description>
-<ul>
-<li>Fixed crash caused by search tree reuse when using board setup (issue #30)</li>
-<li>Find Moves in Callisto did not restrict the second move to the 1x1 piece (issue #32)</li>
-<li>Reduced installation size by compressing images in the manual</li>
-</ul>
-</description>
-</release>
-</releases>
 </component>
