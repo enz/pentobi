@@ -1,21 +1,17 @@
 Pentobi Release Notes
 =====================
 
-Version 32.0-dev (main)
--------------------
+Version 31.1 (29 Nov 2026)
+--------------------------
 
-*
-
-Version 31.1-dev (v31-fixes)
-----------------------------
-
-* Fixed crash caused by search tree reuse when setup was used (issue #30)
+* Fixed crash caused by search tree reuse when using board setup (issue #30)
+* Find Moves and GTP command all_legal in Callisto did not restrict the
+  second move to the 1x1 piece (issue #32)
+* Reduced installation size by compressing images in the manual
+* GTP command save_tree did not include board setup (issue #30)
 * Fixed debug assertion when generating moves in setup positions where a
   first move could cover an opponent’s starting point
 * Fixed search tree reuse after aborted searches (issue #31)
-* Find Moves and GTP command all_legal in Callisto did not restrict the
-  piece to the 1x1 piece in the second move (issue #32)
-* GTP command save_tree did not include board setup (issue #30)
 
 Version 31.0 (01 Oct 2026)
 --------------------------
