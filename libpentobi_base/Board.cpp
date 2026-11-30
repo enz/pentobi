@@ -322,9 +322,6 @@ void Board::init(Variant variant, const Setup* setup)
         place_setup(m_setup);
         m_state_base.to_play = setup->to_play;
         optimize_attach_point_lists();
-        for (Color c : get_colors())
-            if (m_state_color[c].pieces_left.empty())
-                m_state_color[c].points += m_bonus_all_pieces;
     }
     m_moves.clear();
 }
