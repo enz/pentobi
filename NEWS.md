@@ -11,6 +11,7 @@ Version 31.2-dev (v31-fixes)
 ----------------------------
 
 * Fixed localization rebuilds of manual when translations change
+* Bonus points were counted twice in setup positions (#36)
 
 Version 31.1 (29 Nov 2026)
 --------------------------
