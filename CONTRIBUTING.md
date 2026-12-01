@@ -1,17 +1,31 @@
 Contributing to Pentobi
 =======================
 
-Report Bugs
------------
+Source Code Contributions and Bug Reports
+-----------------------------------------
+
+Pentobi is mainly in maintenance mode. There are no plans to add more
+platforms, game variants or features or improve the playing strength of its
+engine.
 
 Bugs can be reported at the
 [issue tracker](https://github.com/enz/pentobi/issues) at GitHub.
 
-Translate
----------
+Translations
+------------
 
 Translations can be contributed at
 [Transifex](https://app.transifex.com/markus-enzenberger/pentobi/).
+
+Use of AI Tools
+---------------
+
+The use of AI tools is permitted, provided that their use is disclosed using
+`Generated-by:` or `Assisted-by:` commit message trailers.
+All contributions must be submitted by a human contributor who takes
+responsibility for their content.
+AI-generated code must be thoroughly reviewed by the contributor before
+submission. Human review of AI-generated translations is strongly encouraged.
 
 Donate
 ------

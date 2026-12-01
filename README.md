@@ -14,8 +14,7 @@ including comments and move variations.
 
 The only officially supported platform is Linux, but releases are usually
 tested to ensure that they can be built for Android. It also runs on
-Linux phones (postmarketOS/Nura). Pentobi is mainly in maintenance mode.
-There are no plans to add more game variants or new features.
+Linux phones (postmarketOS/Nura).
 
 See [INSTALL](INSTALL.md) for instructions on how to build and install
 the program from the sources. See [NEWS](NEWS.md) for release notes.
