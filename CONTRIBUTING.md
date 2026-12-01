@@ -5,8 +5,8 @@ Source Code Contributions and Bug Reports
 -----------------------------------------
 
 Pentobi is mainly in maintenance mode. There are no plans to add more
-platforms, game variants or features or improve the playing strength of its
-engine.
+platforms, game variants or features or to improve the playing strength of
+its engine.
 
 Bugs can be reported at the
 [issue tracker](https://github.com/enz/pentobi/issues) at GitHub.
