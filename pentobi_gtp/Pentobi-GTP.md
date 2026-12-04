@@ -332,6 +332,29 @@ name of the game variant as in the game property value of blksgf files
 Set the seed of the random generator to _n_. See the documentation for
 the command-line option --seed.
 
+`setup` _color_ _move_ [_color_ _move_ ...]
+
+Add pieces to the current position without playing moves, like the setup
+properties of an SGF file. Colors and moves are written as in the `play`
+command. The pieces are not checked for being legal moves, but each must be a
+piece that is left. If this fails, the response is an error and the position
+is undefined; send `clear_board` before further commands. If moves were
+played, the position after these moves becomes the setup and the moves can no
+longer be undone. Example:
+
+```
+set_game Blokus Duo
+clear_board
+setup b d9,c10,d10,e10,d11 w j5,i6,j6,k6,j7
+setup_player b
+```
+
+`setup_player` _color_
+
+Set the color to play in a position without moves after the last `setup`
+command. In other positions, the color to play follows from the last move
+and the command has no effect.
+
 Extension Commands for Developers
 ---------------------------------
 
