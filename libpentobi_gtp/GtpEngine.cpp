@@ -322,7 +322,7 @@ Color GtpEngine::get_color_arg(Arguments args, unsigned i) const
             return Color(1);
         if (s == "3" || s == "red")
             return Color(2);
-        if (s == "4" || s == "green")
+        if ((s == "4" || s == "green") && get_nu_colors(variant) == 4)
             return Color(3);
     }
     throw Failure("invalid color argument '" + s + "'");
