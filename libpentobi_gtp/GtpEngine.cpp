@@ -19,8 +19,10 @@ namespace libpentobi_gtp {
 
 using namespace std;
 using libboardgame_base::RandomGenerator;
+using libboardgame_base::SgfError;
 using libboardgame_base::TreeReader;
 using libboardgame_gtp::Failure;
+using libpentobi_base::ColorMove;
 using libpentobi_base::Grid;
 using libpentobi_base::Move;
 using libpentobi_base::MoveList;
@@ -47,6 +49,8 @@ GtpEngine::GtpEngine(Variant variant)
     add("savesgf", &GtpEngine::cmd_savesgf);
     add("set_game", &GtpEngine::cmd_set_game);
     add("set_random_seed", &GtpEngine::cmd_set_random_seed);
+    add("setup", &GtpEngine::cmd_setup);
+    add("setup_player", &GtpEngine::cmd_setup_player);
     add("showboard", &GtpEngine::cmd_showboard);
     add("undo", &GtpEngine::cmd_undo);
 }
@@ -253,6 +257,51 @@ void GtpEngine::cmd_set_game(Arguments args)
 void GtpEngine::cmd_set_random_seed(Arguments args)
 {
     RandomGenerator::set_global_seed(args.get<RandomGenerator::ResultType>());
+}
+
+/** Add pieces to the current position.
+    Arguments: color move [color move ...]
+    Like setup properties in a file, the pieces are not checked for being legal
+    moves, but each must be a piece that is left. If this fails, the position
+    is undefined until the next clear_board. */
+void GtpEngine::cmd_setup(Arguments args)
+{
+    if (args.get_size() == 0 || args.get_size() % 2 != 0)
+        throw Failure("need pairs of color and move");
+    vector<ColorMove> placements;
+    for (unsigned i = 0; i < args.get_size(); i += 2)
+    {
+        Move mv;
+        if (! get_board().from_string(mv, args.get<string>(i + 1))
+                || mv.is_null())
+            throw Failure("invalid move");
+        placements.emplace_back(get_color_arg(args, i), mv);
+    }
+    try
+    {
+        for (auto& p : placements)
+            m_game.add_setup(p.color, p.move);
+    }
+    catch (const SgfError& e)
+    {
+        throw Failure(e.what());
+    }
+    board_changed();
+}
+
+/** Set the color to play in a setup position.
+    Arguments: color */
+void GtpEngine::cmd_setup_player(Arguments args)
+{
+    try
+    {
+        m_game.set_player(get_color_arg(args));
+    }
+    catch (const SgfError& e)
+    {
+        throw Failure(e.what());
+    }
+    board_changed();
 }
 
 void GtpEngine::cmd_showboard(Response& response)

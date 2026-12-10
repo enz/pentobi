@@ -47,6 +47,8 @@ public:
     void cmd_savesgf(Arguments args);
     void cmd_set_game(Arguments args);
     static void cmd_set_random_seed(Arguments args);
+    void cmd_setup(Arguments args);
+    void cmd_setup_player(Arguments args);
     void cmd_undo();
 
     /** Set the player.
