@@ -247,14 +247,6 @@ Return the CPU time used by the engine since the start of the program.
 Shortcut for the `genmove` command with the color argument set to
 the current color to play.
 
-`get_place` _color_
-
-Get the place of a given color in the list of scores in a final position
-(e.g. in game variant Classic, 1 is the place with the highest score,
-4 the one with the lowest, if all players have a different score). If
-some colors have the same score, they share the same place and the
-string `shared` is appended to the place number.
-
 `get_value`
 
 Get an estimated value of the board position from the view point of the
