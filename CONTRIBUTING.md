@@ -38,8 +38,8 @@ Source Code Overview
 
 Pentobi's Blokus engine is based on classical Monte Carlo tree search, which
 has no longer been state of the art since the introduction of the AlphaZero
-algorithm in 2017. Nevertheless, as of 2026, it remains a strong engine that
-can provide a challenging opponent even for advanced players or serve as a
+algorithm. Nevertheless, as of 2026, it remains a strong engine that can
+provide a challenging opponent even for advanced players or serve as a
 benchmark for other engine developers. In some of the supported game variants,
 it is still the strongest engine existing (or even the only one).
 
