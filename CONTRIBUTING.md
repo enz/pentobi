@@ -36,6 +36,13 @@ If you like this app, you can
 Source Code Overview
 --------------------
 
+Pentobi's Blokus engine is based on classical Monte Carlo tree search, which
+has no longer been state of the art since the introduction of the AlphaZero
+algorithm in 2017. Nevertheless, as of 2026, it remains a strong engine that
+can provide a challenging opponent even for advanced players or serve as a
+benchmark for other engine developers. In some of the supported game variants,
+it is still the strongest engine existing (or even the only one).
+
 The board game modules contain code that is not specific to Blokus and
 could be reused for other board games.
 
@@ -46,7 +53,7 @@ could be reused for other board games.
 * __[libboardgame_test](libboardgame_test)__
   Functionality for unit tests
 * __[libboardgame_mcts](libboardgame_mcts)__
-  Abstract Monte-Carlo tree search (MCTS)
+  Abstract Monte Carlo tree search
 
 The engine modules contain code that is specific to Blokus and the
 computer player used in Pentobi.
