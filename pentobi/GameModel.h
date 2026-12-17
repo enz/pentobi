@@ -37,9 +37,6 @@ public:
     { }
 
 
-    Q_INVOKABLE bool isNull() const { return m_move.is_null(); }
-
-
     ColorMove get() const { return m_move; }
 
 private:
