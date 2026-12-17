@@ -1229,10 +1229,6 @@
         <translation>Rot</translation>
     </message>
     <message>
-        <source>Pentobi failed to generate a move.</source>
-        <translation>Pentobi konnte keinen Zug generieren.</translation>
-    </message>
-    <message>
         <source>Untitled.blksgf</source>
         <translation>Unbenannt.blksgf</translation>
     </message>

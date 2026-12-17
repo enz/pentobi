@@ -1229,10 +1229,6 @@
         <translation>Красный</translation>
     </message>
     <message>
-        <source>Pentobi failed to generate a move.</source>
-        <translation>Pentobi не сумел сгенерировать ход.</translation>
-    </message>
-    <message>
         <source>Untitled.blksgf</source>
         <translation type="unfinished"/>
     </message>

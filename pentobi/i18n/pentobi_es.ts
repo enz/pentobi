@@ -1229,10 +1229,6 @@
         <translation>Rojo</translation>
     </message>
     <message>
-        <source>Pentobi failed to generate a move.</source>
-        <translation>Pentobi no pudo generar un movimiento.</translation>
-    </message>
-    <message>
         <source>Untitled.blksgf</source>
         <translation>Untitled.blksgf</translation>
     </message>

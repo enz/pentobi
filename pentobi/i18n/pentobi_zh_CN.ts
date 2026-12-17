@@ -1229,10 +1229,6 @@
         <translation>红色</translation>
     </message>
     <message>
-        <source>Pentobi failed to generate a move.</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
         <source>Untitled.blksgf</source>
         <translation type="unfinished"/>
     </message>

@@ -1229,10 +1229,6 @@
         <translation>Rød</translation>
     </message>
     <message>
-        <source>Pentobi failed to generate a move.</source>
-        <translation>Pentobi klarte ikke å generere et trekk.</translation>
-    </message>
-    <message>
         <source>Untitled.blksgf</source>
         <translation type="unfinished"/>
     </message>

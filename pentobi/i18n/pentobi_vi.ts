@@ -1229,10 +1229,6 @@
         <translation>Đỏ</translation>
     </message>
     <message>
-        <source>Pentobi failed to generate a move.</source>
-        <translation>Pentobi thất bại trong việc tạo nước đi.</translation>
-    </message>
-    <message>
         <source>Untitled.blksgf</source>
         <translation>Chưa đặt tên.blksgf</translation>
     </message>
