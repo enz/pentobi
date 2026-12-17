@@ -30,8 +30,6 @@ class GameMove
     QML_ELEMENT
     QML_UNCREATABLE("GameMove is only created by GameModel")
 
-    Q_PROPERTY(int color READ color CONSTANT)
-
 public:
     GameMove(QObject* parent, ColorMove mv)
         : QObject(parent),
@@ -41,8 +39,6 @@ public:
 
     Q_INVOKABLE bool isNull() const { return m_move.is_null(); }
 
-
-    int color() const { return static_cast<int>(m_move.color.to_int()); }
 
     ColorMove get() const { return m_move; }
 
