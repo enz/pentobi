@@ -1231,10 +1231,6 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Pentobi failed to generate a move.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Untitled.blksgf</source>
         <translation type="unfinished"></translation>
     </message>
