@@ -755,10 +755,6 @@
         <translation>Установите цвета игроков компьютера</translation>
     </message>
     <message>
-        <source>Make the computer continue to play the current color</source>
-        <translation>Сделать так, чтобы компьютер продолжал играть в текущем цвете</translation>
-    </message>
-    <message>
         <source>Make the computer play the current color</source>
         <translation>Сделать так, чтобы компьютер играл в текущем цвете</translation>
     </message>

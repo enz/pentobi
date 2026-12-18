@@ -755,10 +755,6 @@
         <translation>设置电脑控制的颜色</translation>
     </message>
     <message>
-        <source>Make the computer continue to play the current color</source>
-        <translation>使电脑执当前颜色继续</translation>
-    </message>
-    <message>
         <source>Make the computer play the current color</source>
         <translation>使电脑执当前颜色</translation>
     </message>

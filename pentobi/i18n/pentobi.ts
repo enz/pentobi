@@ -757,10 +757,6 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Make the computer continue to play the current color</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Make the computer play the current color</source>
         <translation type="unfinished"></translation>
     </message>

@@ -755,10 +755,6 @@
         <translation>Đặt màu sắc được chơi bởi máy tính</translation>
     </message>
     <message>
-        <source>Make the computer continue to play the current color</source>
-        <translation>Làm cho máy tính tiếp tục chơi màu hiện tại</translation>
-    </message>
-    <message>
         <source>Make the computer play the current color</source>
         <translation>Làm cho máy tính chơi màu hiện tại</translation>
     </message>

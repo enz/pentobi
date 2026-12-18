@@ -83,17 +83,7 @@ PentobiToolBarBase {
             // PentobiToolButton.pressedAnimation, presses while computer is
             // thinking are ignored anyway.
             autoRepeatInterval: 50
-            ToolTip.text: {
-                var toPlay = gameModel.toPlay
-                if (gameModel.gameVariant === "classic_3" && toPlay === 3)
-                    toPlay = gameModel.altPlayer
-                if ((computerPlays0 && toPlay === 0)
-                        || (computerPlays1 && toPlay === 1)
-                        || (computerPlays2 && toPlay === 2)
-                        || (computerPlays3 && toPlay === 3))
-                    return qsTr("Make the computer continue to play the current color")
-                return qsTr("Make the computer play the current color")
-            }
+            ToolTip.text: qsTr("Make the computer play the current color")
         }
         PentobiToolButton {
             iconSource: "pentobi-stop"

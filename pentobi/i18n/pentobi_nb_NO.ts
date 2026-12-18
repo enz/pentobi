@@ -755,10 +755,6 @@
         <translation>Sett fargene spilt av datamaskinen</translation>
     </message>
     <message>
-        <source>Make the computer continue to play the current color</source>
-        <translation>Få datamaskinen til å fortsette å spille gjeldende farge</translation>
-    </message>
-    <message>
         <source>Make the computer play the current color</source>
         <translation>Få datamaskinen til å spille gjeldende farge</translation>
     </message>

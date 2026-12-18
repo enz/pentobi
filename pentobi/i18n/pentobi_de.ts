@@ -755,10 +755,6 @@
         <translation>Die vom Computer gespielten Farben festlegen</translation>
     </message>
     <message>
-        <source>Make the computer continue to play the current color</source>
-        <translation>Den Computer die gegenwärtige Farbe weiterspielen lassen</translation>
-    </message>
-    <message>
         <source>Make the computer play the current color</source>
         <translation>Den Computer die gegenwärtige Farbe spielen lassen</translation>
     </message>

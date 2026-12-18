@@ -755,10 +755,6 @@
         <translation>Elija los colores con los que jugará la máquina</translation>
     </message>
     <message>
-        <source>Make the computer continue to play the current color</source>
-        <translation>Haga que la máquina siga jugando con el color actual</translation>
-    </message>
-    <message>
         <source>Make the computer play the current color</source>
         <translation>Haga que la máquina juegue con el color actual</translation>
     </message>
