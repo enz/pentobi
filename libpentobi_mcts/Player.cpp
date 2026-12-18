@@ -23,8 +23,8 @@ namespace {
 //   and game in 2-color game variants and 5-6 min in the others.
 // * Level 7, the highest level on mobile devices, is tuned for typical mobile
 //   hardware and uses 4% of the level 9 simulations.
-// * Level 8 uses 20% of the level 9 simulations, roughly the measured middle
-//   between level 7 and 9 wrt. thinking time (not playing strength)
+// * Level 8 uses 20% of the level 9 simulations, the multiplicative middle
+//   between level 7 and 9.
 // * Level 1 is intended to be weak enough for beginners without playing
 //   obviously poor moves. The simulation count depends on the estimated
 //   strength of each game variant and is chosen to achieve an overall rating
