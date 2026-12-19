@@ -70,7 +70,6 @@ void Output::add_result(unsigned n, float result, const Board& bd,
 {
     {
         lock_guard lock(m_mutex);
-        unsigned nu_fast_open = 0;
         ostringstream line;
         line << n << '\t'
              << setprecision(4) << result << '\t'
@@ -110,7 +109,7 @@ void Output::save()
     lock_guard lock(m_mutex);
     {
         ofstream out(m_prefix + ".dat");
-        out << "# Game\tResult\tLength\tPlayerB\tCpuB\tCpuW\tFast\n";
+        out << "# Game\tResult\tLength\tPlayerB\tCpuB\tCpuW\n";
         for (auto& i : m_games)
             out << i.second << '\n';
     }

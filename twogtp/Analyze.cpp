@@ -60,7 +60,6 @@ void analyze(const string& file)
         unsigned player;
         double cpu_b;
         double cpu_w;
-        unsigned fast_open;
         if (columns.size() != 6
                 || ! from_string(columns[1], result)
                 || ! from_string(columns[2], length)
