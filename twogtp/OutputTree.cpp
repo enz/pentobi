@@ -49,8 +49,8 @@ void add(PentobiTree& tree, const SgfNode& node, bool is_player_black,
     }
     ostringstream out;
     out.precision(numeric_limits<double>::digits10);
-    out << count[0] << ' ' << ' ' << avg_result[0] << '\n'
-        << count[1] << ' ' << ' ' << avg_result[1];
+    out << count[0] << ' ' << avg_result[0] << '\n'
+        << count[1] << ' ' << avg_result[1];
     tree.set_comment(node, out.str());
 }
 
