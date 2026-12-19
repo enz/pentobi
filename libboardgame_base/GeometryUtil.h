@@ -14,16 +14,15 @@ namespace libboardgame_base {
 //-----------------------------------------------------------------------------
 
 /** Shift a list of points as close to the (0,0) point as possible.
-    This will minimize the minimum x and y coordinates. The function also
-    returns the width and height of the bounding box and the offset that was
-    subtracted from the points for the shifting.
+    This will minimize the minimum x and y coordinates.
     @note This transformation does not preserve point types. If the original
-    list was compatible with the point types on the board, the new point type of
-    (0,0) will be Geometry::get_point_type(offset).
-    @tparam T An iterator over a container containing CoordPoint element. */
+    list was compatible with the point types on the board, the new point type
+    of (0, 0) will be Geometry::get_point_type(offset).
+    @tparam T An iterator over a container containing CoordPoint element.
+    @param[out] offset Offset that was subtracted from the points for the
+    shifting. */
 template<typename T>
-void normalize_offset(T begin, T end, unsigned& width, unsigned& height,
-                      CoordPoint& offset)
+void normalize_offset(T begin, T end, CoordPoint& offset)
 {
     int min_x = numeric_limits<int>::max();
     int min_y = numeric_limits<int>::max();
@@ -40,8 +39,6 @@ void normalize_offset(T begin, T end, unsigned& width, unsigned& height,
         if (i->y > max_y)
             max_y = i->y;
     }
-    width = static_cast<unsigned>(max_x - min_x + 1);
-    height = static_cast<unsigned>(max_y - min_y + 1);
     offset = CoordPoint(min_x, min_y);
     for (auto i = begin; i != end; ++i)
         *i -= offset;

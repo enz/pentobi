@@ -60,11 +60,9 @@ NormalizedPoints normalize(const PiecePoints& points, unsigned point_type,
         LIBBOARDGAME_LOG("Point type ", point_type, ", type match shift ",
                          normalized.points);
     // Make the coordinates positive and minimal
-    unsigned width; // unused
-    unsigned height; // unused
     CoordPoint offset;
     normalize_offset(normalized.points.begin(), normalized.points.end(),
-                     width, height, offset);
+                     offset);
     normalized.point_type = geo.get_point_type(offset);
     // Sort the coordinates
     sort(normalized.points.begin(), normalized.points.end());
