@@ -4,9 +4,11 @@ Pentobi Release Notes
 Version 32.0-dev (main)
 -----------------------
 
-* Removed the bonus rule, as it is now optional under Mattel's official
-  rules and adds little to gameplay
-* Added AI tools usage policy to CONTRIBUTING
+* Removed the bonus points rule, as it is now optional under Mattel's
+  official rules and adds little to gameplay.
+* Use QApplication instead of QGuiApplication to make native file dialogs
+  work in KDE theme plugin. This adds a dependency on QWidgets.
+* Added AI tool usage policy to CONTRIBUTING.
 
 Version 31.2-dev (v31-fixes)
 ----------------------------

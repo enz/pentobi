@@ -4,8 +4,8 @@
     @copyright GNU General Public License version 3 or later */
 //-----------------------------------------------------------------------------
 
+#include <QApplication>
 #include <QCommandLineParser>
-#include <QGuiApplication>
 #include <QIcon>
 #include <QLibraryInfo>
 #include <QQmlApplicationEngine>
@@ -60,7 +60,9 @@ int main(int argc, char *argv[])
 #ifdef VERSION
     QCoreApplication::setApplicationVersion(QStringLiteral(VERSION));
 #endif
-    QGuiApplication app(argc, argv);
+    // QApplication instead of QGuiApplication is needed for native file
+    // dialogs with KDE theme plugin
+    QApplication app(argc, argv);
     QLocale locale;
     QTranslator qtTranslator;
     if (qtTranslator.load(locale, "qt"_L1, "_"_L1,
