@@ -97,7 +97,6 @@ void TwoGtp::play_game(unsigned game_number)
     sgf.write_property("GM", to_string(m_variant));
     sgf.write_property("GN", game_number);
     sgf.end_node();
-    array<bool, Board::max_moves> is_real_move;
     unsigned player;
     while (! m_bd.is_game_over())
     {
@@ -109,7 +108,6 @@ void TwoGtp::play_game(unsigned game_number)
         auto& player_connection = (player == player_black ? m_black : m_white);
         auto& other_connection = (player == player_black ? m_white : m_black);
         auto color = m_colors[to_play.to_int()];
-        is_real_move[m_bd.get_nu_moves()] = true;
         auto response = player_connection.send("genmove " + color);
         if (response == "resign")
         {
@@ -142,7 +140,7 @@ void TwoGtp::play_game(unsigned game_number)
     sgf.end_tree();
     sgf_string << '\n';
     m_output.add_result(game_number, result, m_bd, player_black, cpu_black,
-                        cpu_white, sgf_string.str(), is_real_move);
+                        cpu_white, sgf_string.str());
 }
 
 void TwoGtp::run()

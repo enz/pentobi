@@ -66,27 +66,22 @@ Output::~Output()
 
 void Output::add_result(unsigned n, float result, const Board& bd,
                         unsigned player_black, double cpu_black,
-                        double cpu_white, const string& sgf,
-                        const array<bool, Board::max_moves>& is_real_move)
+                        double cpu_white, const string& sgf)
 {
     {
         lock_guard lock(m_mutex);
         unsigned nu_fast_open = 0;
-        for (unsigned i = 0; i < bd.get_nu_moves(); ++i)
-            if (! is_real_move[i])
-                ++nu_fast_open;
         ostringstream line;
         line << n << '\t'
              << setprecision(4) << result << '\t'
              << bd.get_nu_moves() << '\t'
              << player_black << '\t'
              << setprecision(5) << cpu_black << '\t'
-             << cpu_white << '\t'
-             << nu_fast_open;
+             << cpu_white;
         m_games.insert({n, line.str()});
         m_sgf_buffer << sgf;
         if (m_create_tree)
-            m_output_tree.add_game(bd, player_black, result, is_real_move);
+            m_output_tree.add_game(bd, player_black, result);
     }
     if (m_timer() > m_save_interval)
     {

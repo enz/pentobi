@@ -36,8 +36,7 @@ public:
     void save(const string& file);
 
     /** Add the moves of a game to the tree and update the move counters. */
-    void add_game(const Board& bd, unsigned player_black, float result,
-                  const array<bool, Board::max_moves>& is_real_move);
+    void add_game(const Board& bd, unsigned player_black, float result);
 
 private:
     using PointTransform = libboardgame_base::PointTransform<Point>;

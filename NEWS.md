@@ -8,6 +8,8 @@ Version 32.0-dev (main)
   official rules and adds little to gameplay.
 * New compile option PENTOBI_USE_QAPPLICATION for native file dialogs with
   KDE theme plugin. Adds a dependency on QWidgets if enabled.
+* Removed obsolete data from previously supported twogtp option --fastopen
+  from result files (makes twogtp --analyze incompatible with old files).
 * Added AI tool usage policy to CONTRIBUTING.
 
 Version 31.2-dev (v31-fixes)

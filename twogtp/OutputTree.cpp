@@ -25,38 +25,32 @@ using libpentobi_base::get_transformed;
 namespace {
 
 void add(PentobiTree& tree, const SgfNode& node, bool is_player_black,
-         bool is_real_move, float result)
+         float result)
 {
     unsigned index = is_player_black ? 0 : 1;
     array<unsigned short, 2> count;
     array<float, 2> avg_result;
-    array<unsigned short, 2> real_count;
     auto comment = SgfTree::get_comment(node);
     if (comment.empty())
     {
         count.fill(0);
         avg_result.fill(0);
-        real_count.fill(0);
         count[index] = 1;
-        real_count[index] = 1;
         avg_result[index] = result;
     }
     else
     {
         istringstream in(comment);
-        in >> count[0] >> real_count[0] >> avg_result[0]
-           >> count[1] >> real_count[1] >> avg_result[1];
+        in >> count[0] >> avg_result[0] >> count[1] >> avg_result[1];
         if (! in)
             throw runtime_error("OutputTree: invalid comment: " + comment);
         ++count[index];
         avg_result[index] += (result - avg_result[index]) / count[index];
-        if (is_real_move)
-            ++real_count[index];
     }
     ostringstream out;
     out.precision(numeric_limits<double>::digits10);
-    out << count[0] << ' ' << real_count[0] << ' ' << avg_result[0] << '\n'
-        << count[1] << ' ' << real_count[1] << ' ' << avg_result[1];
+    out << count[0] << ' ' << ' ' << avg_result[0] << '\n'
+        << count[1] << ' ' << ' ' << avg_result[1];
     tree.set_comment(node, out.str());
 }
 
@@ -88,8 +82,7 @@ OutputTree::OutputTree(Variant variant)
 OutputTree::~OutputTree() = default; // Non-inline to avoid GCC -Winline warning
 
 void OutputTree::add_game(const Board& bd, unsigned player_black,
-                          float result, const array<bool,
-                          Board::max_moves>& is_real_move)
+                          float result)
 {
     if (bd.has_setup())
         throw runtime_error("OutputTree: setup not supported");
@@ -110,7 +103,7 @@ void OutputTree::add_game(const Board& bd, unsigned player_black,
     }
 
     auto node = &m_tree.get_root();
-    add(m_tree, *node, player_black == 0, true, result);
+    add(m_tree, *node, player_black == 0, result);
     unsigned nu_moves_3 = 0;
     for (unsigned i = 0; i < sequence.size(); ++i)
     {
@@ -129,10 +122,10 @@ void OutputTree::add_game(const Board& bd, unsigned player_black,
         {
             child = &m_tree.create_new_child(*node);
             m_tree.set_move(*child, mv);
-            add(m_tree, *child, player == player_black, true, result);
+            add(m_tree, *child, player == player_black, result);
             return;
         }
-        add(m_tree, *child, player == player_black, is_real_move[i], result);
+        add(m_tree, *child, player == player_black, result);
         node = child;
     }
 }
