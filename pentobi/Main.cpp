@@ -4,7 +4,6 @@
     @copyright GNU General Public License version 3 or later */
 //-----------------------------------------------------------------------------
 
-#include <QApplication>
 #include <QCommandLineParser>
 #include <QIcon>
 #include <QLibraryInfo>
@@ -17,6 +16,12 @@
 #include "ImageProvider.h"
 #include "PlayerModel.h"
 #include "libboardgame_base/Log.h"
+
+#ifdef Q_OS_ANDROID
+#include <QGuiApplication>
+#else
+#include <QApplication>
+#endif
 
 using namespace Qt::StringLiterals;
 
@@ -60,9 +65,12 @@ int main(int argc, char *argv[])
 #ifdef VERSION
     QCoreApplication::setApplicationVersion(QStringLiteral(VERSION));
 #endif
-    // QApplication instead of QGuiApplication is needed for native file
-    // dialogs with KDE theme plugin
+#ifdef Q_OS_ANDROID
+    QGuiApplication app(argc, argv);
+#else
+    // Native file dialogs with KDE theme plugin need QApplication
     QApplication app(argc, argv);
+#endif
     QLocale locale;
     QTranslator qtTranslator;
     if (qtTranslator.load(locale, "qt"_L1, "_"_L1,

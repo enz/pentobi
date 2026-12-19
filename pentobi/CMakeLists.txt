@@ -216,10 +216,12 @@ target_link_libraries(pentobi PRIVATE
     Qt::Concurrent
     Qt::Qml
     Qt::QuickControls2
-    Qt::Widgets
     Qt::Xml
     Threads::Threads
     )
+if(NOT ANDROID)
+    target_link_libraries(pentobi PRIVATE Qt::Widgets)
+endif()
 
 add_subdirectory(help)
 if(UNIX AND NOT ANDROID)

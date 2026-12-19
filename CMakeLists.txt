@@ -60,9 +60,11 @@ if(PENTOBI_BUILD_GUI)
     find_program(RSVG_CONVERT rsvg-convert REQUIRED)
     set(CMAKE_AUTORCC ON)
     find_package(Qt6 REQUIRED COMPONENTS
-        Concurrent LinguistTools QuickControls2 Widgets Xml)
+        Concurrent LinguistTools QuickControls2 Xml)
     if(ANDROID)
         find_package(Qt6 REQUIRED COMPONENTS CorePrivate)
+    else()
+        find_package(Qt6 REQUIRED COMPONENTS Widgets)
     endif()
     qt_standard_project_setup(
         REQUIRES 6.11
