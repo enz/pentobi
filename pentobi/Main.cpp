@@ -17,10 +17,10 @@
 #include "PlayerModel.h"
 #include "libboardgame_base/Log.h"
 
-#ifdef Q_OS_ANDROID
-#include <QGuiApplication>
-#else
+#if PENTOBI_USE_QAPPLICATION
 #include <QApplication>
+#else
+#include <QGuiApplication>
 #endif
 
 using namespace Qt::StringLiterals;
@@ -65,11 +65,11 @@ int main(int argc, char *argv[])
 #ifdef VERSION
     QCoreApplication::setApplicationVersion(QStringLiteral(VERSION));
 #endif
-#ifdef Q_OS_ANDROID
-    QGuiApplication app(argc, argv);
-#else
+#if PENTOBI_USE_QAPPLICATION
     // Native file dialogs with KDE theme plugin need QApplication
     QApplication app(argc, argv);
+#else
+    QGuiApplication app(argc, argv);
 #endif
     QLocale locale;
     QTranslator qtTranslator;

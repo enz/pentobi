@@ -13,6 +13,7 @@ include(GNUInstallDirs)
 
 option(PENTOBI_BUILD_GUI "Build GUI" ON)
 option(PENTOBI_BUILD_GTP "Build GTP interface" OFF)
+option(PENTOBI_USE_QAPPLICATION "Use QApplication (for native file dialogs with KDE theme plugin)" OFF)
 option(BUILD_TESTING "Build tests" OFF)
 
 if(NOT CMAKE_BUILD_TYPE AND NOT CMAKE_CONFIGURATION_TYPES)
@@ -63,7 +64,8 @@ if(PENTOBI_BUILD_GUI)
         Concurrent LinguistTools QuickControls2 Xml)
     if(ANDROID)
         find_package(Qt6 REQUIRED COMPONENTS CorePrivate)
-    else()
+    endif()
+    if(PENTOBI_USE_QAPPLICATION)
         find_package(Qt6 REQUIRED COMPONENTS Widgets)
     endif()
     qt_standard_project_setup(

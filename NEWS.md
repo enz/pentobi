@@ -6,8 +6,8 @@ Version 32.0-dev (main)
 
 * Removed the bonus points rule, as it is now optional under Mattel's
   official rules and adds little to gameplay.
-* Use QApplication instead of QGuiApplication to make native file dialogs
-  work in KDE theme plugin. This adds a dependency on QWidgets.
+* New compile option PENTOBI_USE_QAPPLICATION for native file dialogs with
+  KDE theme plugin. Adds a dependency on QWidgets if enabled.
 * Added AI tool usage policy to CONTRIBUTING.
 
 Version 31.2-dev (v31-fixes)
