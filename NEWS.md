@@ -1,23 +1,18 @@
 Pentobi Release Notes
 =====================
 
-Version 32.0-dev (main)
------------------------
+Version 32.0 (20 Dec 2026)
+--------------------------
 
-* Removed the bonus points rule, as it is now optional under Mattel's
+* Removed bonus points rule, as it is now optional under Mattel's
   official rules and adds little to gameplay.
-* New compile option PENTOBI_USE_QAPPLICATION for native file dialogs with
-  KDE theme plugin. Adds a dependency on QWidgets if enabled.
+* New compile option PENTOBI_USE_QAPPLICATION for native file dialogs if
+  KDE theme plugin is used (adds dependency on QWidgets).
+* Fixed localization rebuilds of manual when translations change.
+* Removed documentation for no longer supported GTP command get_place.
 * Removed obsolete data from previously supported twogtp option --fastopen
-  from result files (makes twogtp --analyze incompatible with old files).
+  from result files.
 * Added AI tool usage policy to CONTRIBUTING.
-
-Version 31.2-dev (v31-fixes)
-----------------------------
-
-* Fixed localization rebuilds of manual when translations change
-* Bonus points were counted twice in setup positions (#36)
-* Removed documentation for no longer supported GTP command get_place
 
 Version 31.1 (29 Nov 2026)
 --------------------------
